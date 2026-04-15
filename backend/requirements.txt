@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+motor
+pymongo
+pydantic
+scikit-learn
+pandas
+joblib
+numpy
